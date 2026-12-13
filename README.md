@@ -61,6 +61,7 @@ You can upload plugins here https://open-audio-stack.github.io/open-audio-stack-
 - [plugdata](https://github.com/plugdata-team/plugdata) - Pure Data as a plugin, with a new GUI
 - [ripchord](https://github.com/prg318/ripchord) - Chord tool originally from trackbout; this fork adds CLAP support
 - [RoomReverb](https://github.com/cvde/RoomReverb) - A mono/stereo to stereo algorithmic reverb audio plugin with many presets that lets you add reverberation to your recordings in your DAW
+- [SauceEQ](https://github.com/OpenSauce/SauceEQ) - Zero-latency parametric EQ with dynamic bands, sidechain and a spectrum analyzer
 - [Scrollscope](https://github.com/ardura/Scrollscope) - A simple scrolling oscilloscope
 - [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) - Will be a sampler when its done!
 - [six-sines](https://github.com/baconpaul/six-sines) - That's the right number of sines, I think.
